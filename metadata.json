@@ -1,0 +1,6 @@
+{
+  "name": "Dastarkhwan POS",
+  "description": "Modern Restaurant POS, Kitchen Display System, Inventory & Analytics platform built for Pakistani hospitality businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

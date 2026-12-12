@@ -1,0 +1,1165 @@
+{
+  "settings": {
+    "restaurantName": "Mehran Darbar Grill & Karahi",
+    "activeBranchId": "br-hyd-autobhan",
+    "currencySymbol": "Rs.",
+    "defaultTaxRate": 13,
+    "receiptFooter": "Shukriya for dining with Mehran Darbar · Hyderabad"
+  },
+  "branches": [
+    {
+      "id": "br-hyd-autobhan",
+      "name": "Auto Bhan Flagship",
+      "city": "Hyderabad",
+      "address": "Plot 14-B, Auto Bhan Road, Latifabad Unit 3, Hyderabad",
+      "phone": "+92 22 3821490",
+      "taxRate": 13,
+      "srbNumber": "SRB-HYD-449102"
+    },
+    {
+      "id": "br-hyd-qasimabad",
+      "name": "Qasimabad Express",
+      "city": "Hyderabad",
+      "address": "Main Wadhu Wah Road, Qasimabad Phase 1, Hyderabad",
+      "phone": "+92 22 2659812",
+      "taxRate": 13,
+      "srbNumber": "SRB-HYD-449108"
+    },
+    {
+      "id": "br-khi-clifton",
+      "name": "Clifton Coastal Kitchen",
+      "city": "Karachi",
+      "address": "Block 5, Boat Basin Food Street, Clifton, Karachi",
+      "phone": "+92 21 35867210",
+      "taxRate": 13,
+      "srbNumber": "SRB-KHI-883019"
+    }
+  ],
+  "staff": [
+    {
+      "id": "st-admin",
+      "name": "Tariq Mehmood",
+      "role": "admin",
+      "pin": "1111",
+      "branchId": "br-hyd-autobhan",
+      "active": true,
+      "shiftLabel": "Full Day · Operations",
+      "phone": "0300-3014820"
+    },
+    {
+      "id": "st-cashier",
+      "name": "Bilal Shaikh",
+      "role": "cashier",
+      "pin": "2222",
+      "branchId": "br-hyd-autobhan",
+      "active": true,
+      "shiftLabel": "Evening Shift · Counter 1",
+      "phone": "0333-2691145"
+    },
+    {
+      "id": "st-waiter",
+      "name": "Saad Qureshi",
+      "role": "waiter",
+      "pin": "3333",
+      "branchId": "br-hyd-autobhan",
+      "active": true,
+      "shiftLabel": "Floor A · Tables T-01 to T-08",
+      "phone": "0312-8840912"
+    },
+    {
+      "id": "st-kitchen",
+      "name": "Ustad Rashid Ali",
+      "role": "kitchen",
+      "pin": "4444",
+      "branchId": "br-hyd-autobhan",
+      "active": true,
+      "shiftLabel": "Main Karahi & BBQ Line",
+      "phone": "0345-8129304"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "inv-mutton",
+      "name": "Fresh Mutton (Bone-In)",
+      "unit": "kg",
+      "quantity": 18.5,
+      "minThreshold": 6,
+      "costPerUnit": 1950,
+      "category": "Meat & Poultry",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-chicken",
+      "name": "Chicken Curry & Boneless Cut",
+      "unit": "kg",
+      "quantity": 28,
+      "minThreshold": 8,
+      "costPerUnit": 680,
+      "category": "Meat & Poultry",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-beef",
+      "name": "Beef Mince & Seekh Cut",
+      "unit": "kg",
+      "quantity": 14,
+      "minThreshold": 5,
+      "costPerUnit": 1150,
+      "category": "Meat & Poultry",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-rice",
+      "name": "Super Kernel Basmati Rice",
+      "unit": "kg",
+      "quantity": 42,
+      "minThreshold": 12,
+      "costPerUnit": 360,
+      "category": "Dry Staples",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-flour",
+      "name": "Fine Wheat Flour (Naan / Dough)",
+      "unit": "kg",
+      "quantity": 35,
+      "minThreshold": 10,
+      "costPerUnit": 145,
+      "category": "Dry Staples",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-oil",
+      "name": "Cooking Oil",
+      "unit": "L",
+      "quantity": 24,
+      "minThreshold": 8,
+      "costPerUnit": 520,
+      "category": "Pantry & Oils",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-tomatoes",
+      "name": "Fresh Red Tomatoes",
+      "unit": "kg",
+      "quantity": 16,
+      "minThreshold": 5,
+      "costPerUnit": 180,
+      "category": "Produce",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-buns",
+      "name": "Brioche Burger Buns",
+      "unit": "pcs",
+      "quantity": 9,
+      "minThreshold": 15,
+      "costPerUnit": 65,
+      "category": "Bakery",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-mozzarella",
+      "name": "Mozzarella Cheese Block",
+      "unit": "kg",
+      "quantity": 2.2,
+      "minThreshold": 3,
+      "costPerUnit": 1650,
+      "category": "Dairy",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-cheddar",
+      "name": "Cheddar Cheese Slices",
+      "unit": "pcs",
+      "quantity": 38,
+      "minThreshold": 15,
+      "costPerUnit": 45,
+      "category": "Dairy",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-yogurt",
+      "name": "Fresh Dahi / Yogurt",
+      "unit": "kg",
+      "quantity": 9.5,
+      "minThreshold": 4,
+      "costPerUnit": 240,
+      "category": "Dairy",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-spices",
+      "name": "Signature Masala & Spice Mix",
+      "unit": "kg",
+      "quantity": 7.5,
+      "minThreshold": 2,
+      "costPerUnit": 920,
+      "category": "Pantry & Oils",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-mint",
+      "name": "Fresh Mint Bunches",
+      "unit": "bunch",
+      "quantity": 4,
+      "minThreshold": 8,
+      "costPerUnit": 40,
+      "category": "Produce",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-lemons",
+      "name": "Fresh Lemons",
+      "unit": "pcs",
+      "quantity": 64,
+      "minThreshold": 20,
+      "costPerUnit": 15,
+      "category": "Produce",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-soda",
+      "name": "Chilled Soda & Soft Drink Base",
+      "unit": "L",
+      "quantity": 26,
+      "minThreshold": 10,
+      "costPerUnit": 140,
+      "category": "Beverages",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    },
+    {
+      "id": "inv-fries",
+      "name": "Frozen Straight-Cut Fries",
+      "unit": "kg",
+      "quantity": 13,
+      "minThreshold": 5,
+      "costPerUnit": 420,
+      "category": "Frozen",
+      "lastUpdated": "2026-12-11T11:48:15.627Z"
+    }
+  ],
+  "menu": [
+    {
+      "id": "menu-mutton-karahi",
+      "name": "Peshawari Mutton Karahi (Full)",
+      "description": "1kg fresh bone-in mutton seared in iron wok with vine tomatoes, julienned ginger, and green chilies.",
+      "price": 3450,
+      "category": "Karahi",
+      "imageUrl": "/src/assets/images/menu_mutton_karahi_1796989384967.jpg",
+      "available": true,
+      "prepTimeMins": 28,
+      "recipe": [
+        {
+          "ingredientId": "inv-mutton",
+          "quantity": 1
+        },
+        {
+          "ingredientId": "inv-tomatoes",
+          "quantity": 0.5
+        },
+        {
+          "ingredientId": "inv-oil",
+          "quantity": 0.15
+        },
+        {
+          "ingredientId": "inv-spices",
+          "quantity": 0.04
+        }
+      ]
+    },
+    {
+      "id": "menu-chicken-karahi",
+      "name": "Charsi Chicken Karahi (Half)",
+      "description": "Classic highway-style chicken karahi finished with crushed black pepper and fresh coriander.",
+      "price": 1550,
+      "category": "Karahi",
+      "available": true,
+      "prepTimeMins": 22,
+      "recipe": [
+        {
+          "ingredientId": "inv-chicken",
+          "quantity": 0.6
+        },
+        {
+          "ingredientId": "inv-tomatoes",
+          "quantity": 0.3
+        },
+        {
+          "ingredientId": "inv-oil",
+          "quantity": 0.1
+        },
+        {
+          "ingredientId": "inv-spices",
+          "quantity": 0.03
+        }
+      ]
+    },
+    {
+      "id": "menu-sindhi-biryani",
+      "name": "Hyderabadi Sindhi Chicken Biryani",
+      "description": "Aromatic saffron basmati layered with spiced chicken, aloo bukhara, caramelized onions, and mint.",
+      "price": 680,
+      "category": "Biryani",
+      "imageUrl": "/src/assets/images/menu_sindhi_biryani_1796989386070.jpg",
+      "available": true,
+      "prepTimeMins": 12,
+      "recipe": [
+        {
+          "ingredientId": "inv-rice",
+          "quantity": 0.35
+        },
+        {
+          "ingredientId": "inv-chicken",
+          "quantity": 0.35
+        },
+        {
+          "ingredientId": "inv-oil",
+          "quantity": 0.06
+        },
+        {
+          "ingredientId": "inv-spices",
+          "quantity": 0.025
+        }
+      ]
+    },
+    {
+      "id": "menu-mutton-biryani",
+      "name": "Shahi Mutton Dum Biryani",
+      "description": "Slow-cooked dum biryani with tender mutton pieces, served with chilled zeera raita.",
+      "price": 1150,
+      "category": "Biryani",
+      "available": true,
+      "prepTimeMins": 15,
+      "recipe": [
+        {
+          "ingredientId": "inv-rice",
+          "quantity": 0.35
+        },
+        {
+          "ingredientId": "inv-mutton",
+          "quantity": 0.35
+        },
+        {
+          "ingredientId": "inv-yogurt",
+          "quantity": 0.1
+        },
+        {
+          "ingredientId": "inv-spices",
+          "quantity": 0.03
+        }
+      ]
+    },
+    {
+      "id": "menu-zinger-burger",
+      "name": "Zinger Crunch Fillet Burger",
+      "description": "Crispy spiced chicken thigh fillet, cheddar melt, iceberg lettuce, and smoky garlic sauce with fries.",
+      "price": 690,
+      "category": "Burgers",
+      "imageUrl": "/src/assets/images/menu_zinger_burger_1796989383369.jpg",
+      "available": true,
+      "prepTimeMins": 14,
+      "recipe": [
+        {
+          "ingredientId": "inv-buns",
+          "quantity": 1
+        },
+        {
+          "ingredientId": "inv-chicken",
+          "quantity": 0.22
+        },
+        {
+          "ingredientId": "inv-cheddar",
+          "quantity": 1
+        },
+        {
+          "ingredientId": "inv-fries",
+          "quantity": 0.15
+        },
+        {
+          "ingredientId": "inv-oil",
+          "quantity": 0.05
+        }
+      ]
+    },
+    {
+      "id": "menu-smash-burger",
+      "name": "Double Beef Smash Burger",
+      "description": "Two seared prime beef patties, double cheddar, caramelized onions, and house pickle relish.",
+      "price": 920,
+      "category": "Burgers",
+      "available": true,
+      "prepTimeMins": 15,
+      "recipe": [
+        {
+          "ingredientId": "inv-buns",
+          "quantity": 1
+        },
+        {
+          "ingredientId": "inv-beef",
+          "quantity": 0.26
+        },
+        {
+          "ingredientId": "inv-cheddar",
+          "quantity": 2
+        },
+        {
+          "ingredientId": "inv-fries",
+          "quantity": 0.15
+        }
+      ]
+    },
+    {
+      "id": "menu-tikka-pizza",
+      "name": "Smoky Chicken Tikka Pizza (12\")",
+      "description": "Stone-baked crust with chargrilled chicken tikka, red onions, capsicum, and mozzarella.",
+      "price": 1690,
+      "category": "Pizza",
+      "imageUrl": "/src/assets/images/menu_tikka_pizza_1796989386427.jpg",
+      "available": true,
+      "prepTimeMins": 18,
+      "recipe": [
+        {
+          "ingredientId": "inv-flour",
+          "quantity": 0.3
+        },
+        {
+          "ingredientId": "inv-mozzarella",
+          "quantity": 0.22
+        },
+        {
+          "ingredientId": "inv-chicken",
+          "quantity": 0.25
+        },
+        {
+          "ingredientId": "inv-tomatoes",
+          "quantity": 0.12
+        }
+      ]
+    },
+    {
+      "id": "menu-fajita-pizza",
+      "name": "Behari Kabab Crown Pizza (12\")",
+      "description": "Spiced beef Behari chunks, roasted jalapenos, olives, and double mozzarella blend.",
+      "price": 1850,
+      "category": "Pizza",
+      "available": true,
+      "prepTimeMins": 19,
+      "recipe": [
+        {
+          "ingredientId": "inv-flour",
+          "quantity": 0.3
+        },
+        {
+          "ingredientId": "inv-mozzarella",
+          "quantity": 0.24
+        },
+        {
+          "ingredientId": "inv-beef",
+          "quantity": 0.22
+        },
+        {
+          "ingredientId": "inv-tomatoes",
+          "quantity": 0.12
+        }
+      ]
+    },
+    {
+      "id": "menu-bbq-platter",
+      "name": "Darbar Charcoal BBQ Platter",
+      "description": "4 Beef Seekh Kababs, 6 Chicken Malai Boti pieces, charred tomatoes, and mint chutney.",
+      "price": 2250,
+      "category": "BBQ",
+      "imageUrl": "/src/assets/images/menu_bbq_platter_1796989388468.jpg",
+      "available": true,
+      "prepTimeMins": 24,
+      "recipe": [
+        {
+          "ingredientId": "inv-beef",
+          "quantity": 0.4
+        },
+        {
+          "ingredientId": "inv-chicken",
+          "quantity": 0.4
+        },
+        {
+          "ingredientId": "inv-yogurt",
+          "quantity": 0.15
+        },
+        {
+          "ingredientId": "inv-spices",
+          "quantity": 0.03
+        }
+      ]
+    },
+    {
+      "id": "menu-malai-boti",
+      "name": "Creamy Chicken Malai Boti",
+      "description": "8 boneless charcoal-grilled skewers marinated in fresh cream, green chili, and white pepper.",
+      "price": 980,
+      "category": "BBQ",
+      "available": true,
+      "prepTimeMins": 18,
+      "recipe": [
+        {
+          "ingredientId": "inv-chicken",
+          "quantity": 0.35
+        },
+        {
+          "ingredientId": "inv-yogurt",
+          "quantity": 0.12
+        },
+        {
+          "ingredientId": "inv-spices",
+          "quantity": 0.02
+        }
+      ]
+    },
+    {
+      "id": "menu-mint-margarita",
+      "name": "Fresh Mint Margarita",
+      "description": "Crushed ice blended with garden mint leaves, fresh lime juice, black salt, and chilled soda.",
+      "price": 320,
+      "category": "Drinks",
+      "imageUrl": "/src/assets/images/menu_mint_margarita_1796989387957.jpg",
+      "available": true,
+      "prepTimeMins": 4,
+      "recipe": [
+        {
+          "ingredientId": "inv-mint",
+          "quantity": 0.5
+        },
+        {
+          "ingredientId": "inv-lemons",
+          "quantity": 2
+        },
+        {
+          "ingredientId": "inv-soda",
+          "quantity": 0.25
+        }
+      ]
+    },
+    {
+      "id": "menu-sweet-lassi",
+      "name": "Punjabi Matka Sweet Lassi",
+      "description": "Thick churned yogurt lassi topped with malai cream and crushed pistachios.",
+      "price": 290,
+      "category": "Drinks",
+      "available": true,
+      "prepTimeMins": 5,
+      "recipe": [
+        {
+          "ingredientId": "inv-yogurt",
+          "quantity": 0.25
+        }
+      ]
+    },
+    {
+      "id": "menu-garlic-naan",
+      "name": "Tandoori Garlic Butter Naan",
+      "description": "Crisp clay-oven naan brushed with roasted garlic butter and fresh coriander.",
+      "price": 120,
+      "category": "Sides",
+      "available": true,
+      "prepTimeMins": 6,
+      "recipe": [
+        {
+          "ingredientId": "inv-flour",
+          "quantity": 0.15
+        }
+      ]
+    },
+    {
+      "id": "menu-loaded-fries",
+      "name": "Masala Loaded Fries",
+      "description": "Crispy fries tossed in chatpata masala, melted cheddar drizzle, and jalapenos.",
+      "price": 450,
+      "category": "Sides",
+      "available": true,
+      "prepTimeMins": 8,
+      "recipe": [
+        {
+          "ingredientId": "inv-fries",
+          "quantity": 0.3
+        },
+        {
+          "ingredientId": "inv-cheddar",
+          "quantity": 1
+        },
+        {
+          "ingredientId": "inv-oil",
+          "quantity": 0.04
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1041",
+      "orderNumber": "ORD-1041",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "dine-in",
+      "tableNumber": "T-04",
+      "waiterName": "Saad Qureshi",
+      "items": [
+        {
+          "menuItemId": "menu-mutton-karahi",
+          "name": "Peshawari Mutton Karahi (Full)",
+          "price": 3450,
+          "quantity": 1
+        },
+        {
+          "menuItemId": "menu-garlic-naan",
+          "name": "Tandoori Garlic Butter Naan",
+          "price": 120,
+          "quantity": 4
+        },
+        {
+          "menuItemId": "menu-mint-margarita",
+          "name": "Fresh Mint Margarita",
+          "price": 320,
+          "quantity": 3
+        }
+      ],
+      "notes": "Extra julienned ginger on karahi; less spicy.",
+      "subtotal": 4890,
+      "discountType": "fixed",
+      "discountValue": 0,
+      "discountAmount": 0,
+      "taxRate": 13,
+      "taxAmount": 636,
+      "total": 5526,
+      "kitchenStatus": "new",
+      "paymentStatus": "unpaid",
+      "inventoryDeducted": false,
+      "createdAt": "2026-12-11T11:44:15.628Z",
+      "updatedAt": "2026-12-11T11:44:15.628Z"
+    },
+    {
+      "id": "ord-1040",
+      "orderNumber": "ORD-1040",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "takeaway",
+      "customerName": "Ahsan Memon",
+      "items": [
+        {
+          "menuItemId": "menu-zinger-burger",
+          "name": "Zinger Crunch Fillet Burger",
+          "price": 690,
+          "quantity": 2
+        },
+        {
+          "menuItemId": "menu-loaded-fries",
+          "name": "Masala Loaded Fries",
+          "price": 450,
+          "quantity": 1
+        },
+        {
+          "menuItemId": "menu-mint-margarita",
+          "name": "Fresh Mint Margarita",
+          "price": 320,
+          "quantity": 2
+        }
+      ],
+      "notes": "Pack garlic sauce separately.",
+      "subtotal": 2470,
+      "discountType": "fixed",
+      "discountValue": 0,
+      "discountAmount": 0,
+      "taxRate": 13,
+      "taxAmount": 321,
+      "total": 2791,
+      "kitchenStatus": "new",
+      "paymentStatus": "paid",
+      "paymentMethod": "easypaisa",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-11T11:40:15.628Z",
+      "updatedAt": "2026-12-11T11:40:15.628Z"
+    },
+    {
+      "id": "ord-1039",
+      "orderNumber": "ORD-1039",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "dine-in",
+      "tableNumber": "T-02",
+      "waiterName": "Saad Qureshi",
+      "items": [
+        {
+          "menuItemId": "menu-tikka-pizza",
+          "name": "Smoky Chicken Tikka Pizza (12\")",
+          "price": 1690,
+          "quantity": 1
+        },
+        {
+          "menuItemId": "menu-bbq-platter",
+          "name": "Darbar Charcoal BBQ Platter",
+          "price": 2250,
+          "quantity": 1
+        },
+        {
+          "menuItemId": "menu-sweet-lassi",
+          "name": "Punjabi Matka Sweet Lassi",
+          "price": 290,
+          "quantity": 2
+        }
+      ],
+      "notes": "Serve pizza first for kids.",
+      "subtotal": 4520,
+      "discountType": "fixed",
+      "discountValue": 0,
+      "discountAmount": 0,
+      "taxRate": 13,
+      "taxAmount": 588,
+      "total": 5108,
+      "kitchenStatus": "preparing",
+      "paymentStatus": "unpaid",
+      "inventoryDeducted": false,
+      "createdAt": "2026-12-11T11:32:15.628Z",
+      "updatedAt": "2026-12-11T11:37:15.628Z"
+    },
+    {
+      "id": "ord-1038",
+      "orderNumber": "ORD-1038",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "dine-in",
+      "tableNumber": "T-07",
+      "waiterName": "Saad Qureshi",
+      "items": [
+        {
+          "menuItemId": "menu-sindhi-biryani",
+          "name": "Hyderabadi Sindhi Chicken Biryani",
+          "price": 680,
+          "quantity": 3
+        },
+        {
+          "menuItemId": "menu-mint-margarita",
+          "name": "Fresh Mint Margarita",
+          "price": 320,
+          "quantity": 3
+        }
+      ],
+      "subtotal": 3000,
+      "discountType": "percent",
+      "discountValue": 10,
+      "discountAmount": 300,
+      "taxRate": 13,
+      "taxAmount": 351,
+      "total": 3051,
+      "kitchenStatus": "ready",
+      "paymentStatus": "unpaid",
+      "inventoryDeducted": false,
+      "createdAt": "2026-12-11T11:22:15.628Z",
+      "updatedAt": "2026-12-11T11:45:15.628Z"
+    },
+    {
+      "id": "ord-1037",
+      "orderNumber": "ORD-1037",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "takeaway",
+      "customerName": "Dr. Farhan Talpur",
+      "items": [
+        {
+          "menuItemId": "menu-chicken-karahi",
+          "name": "Charsi Chicken Karahi (Half)",
+          "price": 1550,
+          "quantity": 1
+        },
+        {
+          "menuItemId": "menu-garlic-naan",
+          "name": "Tandoori Garlic Butter Naan",
+          "price": 120,
+          "quantity": 3
+        }
+      ],
+      "subtotal": 1910,
+      "discountType": "fixed",
+      "discountValue": 0,
+      "discountAmount": 0,
+      "taxRate": 13,
+      "taxAmount": 248,
+      "total": 2158,
+      "kitchenStatus": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "cash",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-11T10:48:15.628Z",
+      "updatedAt": "2026-12-11T10:48:15.628Z"
+    },
+    {
+      "id": "ord-1036",
+      "orderNumber": "ORD-1036",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "dine-in",
+      "tableNumber": "T-01",
+      "waiterName": "Saad Qureshi",
+      "items": [
+        {
+          "menuItemId": "menu-smash-burger",
+          "name": "Double Beef Smash Burger",
+          "price": 920,
+          "quantity": 2
+        },
+        {
+          "menuItemId": "menu-zinger-burger",
+          "name": "Zinger Crunch Fillet Burger",
+          "price": 690,
+          "quantity": 1
+        },
+        {
+          "menuItemId": "menu-mint-margarita",
+          "name": "Fresh Mint Margarita",
+          "price": 320,
+          "quantity": 3
+        }
+      ],
+      "subtotal": 3490,
+      "discountType": "fixed",
+      "discountValue": 0,
+      "discountAmount": 0,
+      "taxRate": 13,
+      "taxAmount": 454,
+      "total": 3944,
+      "kitchenStatus": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "card",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-11T09:48:15.628Z",
+      "updatedAt": "2026-12-11T09:48:15.628Z"
+    },
+    {
+      "id": "ord-1035",
+      "orderNumber": "ORD-1035",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "dine-in",
+      "tableNumber": "T-05",
+      "waiterName": "Saad Qureshi",
+      "items": [
+        {
+          "menuItemId": "menu-mutton-biryani",
+          "name": "Shahi Mutton Dum Biryani",
+          "price": 1150,
+          "quantity": 2
+        },
+        {
+          "menuItemId": "menu-malai-boti",
+          "name": "Creamy Chicken Malai Boti",
+          "price": 980,
+          "quantity": 1
+        },
+        {
+          "menuItemId": "menu-sweet-lassi",
+          "name": "Punjabi Matka Sweet Lassi",
+          "price": 290,
+          "quantity": 2
+        }
+      ],
+      "subtotal": 3860,
+      "discountType": "fixed",
+      "discountValue": 200,
+      "discountAmount": 200,
+      "taxRate": 13,
+      "taxAmount": 476,
+      "total": 4136,
+      "kitchenStatus": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "jazzcash",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-11T08:48:15.628Z",
+      "updatedAt": "2026-12-11T08:48:15.628Z"
+    },
+    {
+      "id": "ord-1034",
+      "orderNumber": "ORD-1034",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "takeaway",
+      "customerName": "Nadia Bhutto",
+      "items": [
+        {
+          "menuItemId": "menu-fajita-pizza",
+          "name": "Behari Kabab Crown Pizza (12\")",
+          "price": 1850,
+          "quantity": 2
+        },
+        {
+          "menuItemId": "menu-loaded-fries",
+          "name": "Masala Loaded Fries",
+          "price": 450,
+          "quantity": 2
+        }
+      ],
+      "subtotal": 4600,
+      "discountType": "fixed",
+      "discountValue": 0,
+      "discountAmount": 0,
+      "taxRate": 13,
+      "taxAmount": 598,
+      "total": 5198,
+      "kitchenStatus": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "cash",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-11T06:48:15.628Z",
+      "updatedAt": "2026-12-11T06:48:15.628Z"
+    },
+    {
+      "id": "ord-1033",
+      "orderNumber": "ORD-1033",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "dine-in",
+      "tableNumber": "T-03",
+      "items": [
+        {
+          "menuItemId": "menu-mutton-karahi",
+          "name": "Peshawari Mutton Karahi (Full)",
+          "price": 3450,
+          "quantity": 1
+        },
+        {
+          "menuItemId": "menu-bbq-platter",
+          "name": "Darbar Charcoal BBQ Platter",
+          "price": 2250,
+          "quantity": 1
+        },
+        {
+          "menuItemId": "menu-garlic-naan",
+          "name": "Tandoori Garlic Butter Naan",
+          "price": 120,
+          "quantity": 6
+        }
+      ],
+      "subtotal": 6420,
+      "discountType": "fixed",
+      "discountValue": 0,
+      "discountAmount": 0,
+      "taxRate": 13,
+      "taxAmount": 835,
+      "total": 7255,
+      "kitchenStatus": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "card",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-10T20:20:00.000Z",
+      "updatedAt": "2026-12-10T20:20:00.000Z"
+    },
+    {
+      "id": "ord-1032",
+      "orderNumber": "ORD-1032",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "dine-in",
+      "tableNumber": "T-06",
+      "items": [
+        {
+          "menuItemId": "menu-sindhi-biryani",
+          "name": "Hyderabadi Sindhi Chicken Biryani",
+          "price": 680,
+          "quantity": 4
+        },
+        {
+          "menuItemId": "menu-zinger-burger",
+          "name": "Zinger Crunch Fillet Burger",
+          "price": 690,
+          "quantity": 2
+        }
+      ],
+      "subtotal": 4100,
+      "discountType": "fixed",
+      "discountValue": 0,
+      "discountAmount": 0,
+      "taxRate": 13,
+      "taxAmount": 533,
+      "total": 4633,
+      "kitchenStatus": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "cash",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-09T19:20:00.000Z",
+      "updatedAt": "2026-12-09T19:20:00.000Z"
+    },
+    {
+      "id": "ord-1031",
+      "orderNumber": "ORD-1031",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "takeaway",
+      "customerName": "Kamran Soomro",
+      "items": [
+        {
+          "menuItemId": "menu-tikka-pizza",
+          "name": "Smoky Chicken Tikka Pizza (12\")",
+          "price": 1690,
+          "quantity": 2
+        },
+        {
+          "menuItemId": "menu-mint-margarita",
+          "name": "Fresh Mint Margarita",
+          "price": 320,
+          "quantity": 4
+        }
+      ],
+      "subtotal": 4660,
+      "discountType": "fixed",
+      "discountValue": 0,
+      "discountAmount": 0,
+      "taxRate": 13,
+      "taxAmount": 606,
+      "total": 5266,
+      "kitchenStatus": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "easypaisa",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-08T21:20:00.000Z",
+      "updatedAt": "2026-12-08T21:20:00.000Z"
+    },
+    {
+      "id": "ord-1030",
+      "orderNumber": "ORD-1030",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "dine-in",
+      "tableNumber": "T-08",
+      "items": [
+        {
+          "menuItemId": "menu-mutton-karahi",
+          "name": "Peshawari Mutton Karahi (Full)",
+          "price": 3450,
+          "quantity": 2
+        },
+        {
+          "menuItemId": "menu-garlic-naan",
+          "name": "Tandoori Garlic Butter Naan",
+          "price": 120,
+          "quantity": 8
+        }
+      ],
+      "subtotal": 7860,
+      "discountType": "fixed",
+      "discountValue": 500,
+      "discountAmount": 500,
+      "taxRate": 13,
+      "taxAmount": 957,
+      "total": 8317,
+      "kitchenStatus": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "cash",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-07T20:20:00.000Z",
+      "updatedAt": "2026-12-07T20:20:00.000Z"
+    },
+    {
+      "id": "ord-1029",
+      "orderNumber": "ORD-1029",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "dine-in",
+      "tableNumber": "T-02",
+      "items": [
+        {
+          "menuItemId": "menu-bbq-platter",
+          "name": "Darbar Charcoal BBQ Platter",
+          "price": 2250,
+          "quantity": 2
+        },
+        {
+          "menuItemId": "menu-sindhi-biryani",
+          "name": "Hyderabadi Sindhi Chicken Biryani",
+          "price": 680,
+          "quantity": 3
+        }
+      ],
+      "subtotal": 6540,
+      "discountType": "fixed",
+      "discountValue": 0,
+      "discountAmount": 0,
+      "taxRate": 13,
+      "taxAmount": 850,
+      "total": 7390,
+      "kitchenStatus": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "bank_transfer",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-06T19:20:00.000Z",
+      "updatedAt": "2026-12-06T19:20:00.000Z"
+    },
+    {
+      "id": "ord-1028",
+      "orderNumber": "ORD-1028",
+      "branchId": "br-hyd-autobhan",
+      "orderType": "takeaway",
+      "customerName": "NIC Hyderabad Team Lunch",
+      "items": [
+        {
+          "menuItemId": "menu-sindhi-biryani",
+          "name": "Hyderabadi Sindhi Chicken Biryani",
+          "price": 680,
+          "quantity": 8
+        },
+        {
+          "menuItemId": "menu-zinger-burger",
+          "name": "Zinger Crunch Fillet Burger",
+          "price": 690,
+          "quantity": 4
+        },
+        {
+          "menuItemId": "menu-mint-margarita",
+          "name": "Fresh Mint Margarita",
+          "price": 320,
+          "quantity": 10
+        }
+      ],
+      "subtotal": 11400,
+      "discountType": "percent",
+      "discountValue": 10,
+      "discountAmount": 1140,
+      "taxRate": 13,
+      "taxAmount": 1334,
+      "total": 11594,
+      "kitchenStatus": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "bank_transfer",
+      "inventoryDeducted": true,
+      "createdAt": "2026-12-05T13:20:00.000Z",
+      "updatedAt": "2026-12-05T13:20:00.000Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1",
+      "branchId": "br-hyd-autobhan",
+      "title": "Fresh Mutton & Chicken Wholesale Lot",
+      "category": "Raw Ingredients",
+      "amount": 18500,
+      "date": "2026-12-11T09:20:00.000Z",
+      "notes": "Morning Sabzi & Meat Market delivery"
+    },
+    {
+      "id": "exp-2",
+      "branchId": "br-hyd-autobhan",
+      "title": "LPG Commercial Gas Cylinders (4x)",
+      "category": "Utilities & Fuel",
+      "amount": 9200,
+      "date": "2026-12-10T10:20:00.000Z"
+    },
+    {
+      "id": "exp-3",
+      "branchId": "br-hyd-autobhan",
+      "title": "Kitchen & Floor Daily Staff Allowance",
+      "category": "Payroll",
+      "amount": 12000,
+      "date": "2026-12-09T18:20:00.000Z"
+    },
+    {
+      "id": "exp-4",
+      "branchId": "br-hyd-autobhan",
+      "title": "Takeaway Boxes, Foil & Paper Bags",
+      "category": "Packaging",
+      "amount": 4300,
+      "date": "2026-12-08T11:20:00.000Z"
+    },
+    {
+      "id": "exp-5",
+      "branchId": "br-hyd-autobhan",
+      "title": "HESCO Electricity & Backup Generator Diesel",
+      "category": "Utilities & Fuel",
+      "amount": 11400,
+      "date": "2026-12-06T15:20:00.000Z"
+    }
+  ],
+  "nextOrderSeq": 1042
+}
